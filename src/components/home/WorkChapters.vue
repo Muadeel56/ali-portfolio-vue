@@ -40,9 +40,9 @@ const rows = chapters.map((chapter) => {
         :number="number"
         :total="total"
         eyebrow="Range"
-        title="Five chapters of work"
+        title="Six chapters of work"
         accent="chapters"
-        intro="Brand films, fashion campaigns, documentaries, social cuts and weddings."
+        intro="Weddings, success stories, brand films, fashion campaigns, documentaries and social cuts."
       />
 
       <ol class="work-chapters__list">

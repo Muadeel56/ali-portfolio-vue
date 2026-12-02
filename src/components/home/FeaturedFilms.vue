@@ -40,7 +40,7 @@ const sizes = ['(max-width: 899px) 100vw, 66vw', '(max-width: 899px) 100vw, 33vw
         eyebrow="Featured"
         title="Selected films"
         accent="films"
-        intro="Three pieces that show the range: brand, bridal and documentary storytelling."
+        intro="Three pieces that show the range: success stories, bridal and documentary storytelling."
       />
 
       <div class="featured-films__grid grid-12">
