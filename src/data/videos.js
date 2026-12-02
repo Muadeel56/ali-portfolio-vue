@@ -38,28 +38,29 @@ export const videos = [
   },
   {
     slug: 'talha-success-story',
-    title: 'Employee Success Story',
+    title: 'Talha Success Story',
     client: 'Touchstone Communications',
-    category: 'documentary',
+    category: 'success-stories',
     year: 2026,
-    type: 'Corporate Documentary',
+    type: 'Success Story',
     duration: 137,
     aspect: '16:9',
     featured: false,
-    desc: 'A personal story of growth and ambition — documenting a Touchstone Communications employee\'s journey.',
+    desc: 'Talha\'s journey at Touchstone Communications — a personal story of growth and ambition.',
     ...assets('talha-success-story'),
   },
+  // Encoded under its old slug, so the assets keep the touchstone-brand-film paths.
   {
-    slug: 'touchstone-brand-film',
-    title: 'Corporate Brand Film',
+    slug: 'aiman-success-story',
+    title: 'Aiman Success Story',
     client: 'Touchstone Communications',
-    category: 'brand',
+    category: 'success-stories',
     year: 2026,
-    type: 'Brand Film',
+    type: 'Success Story',
     duration: 118,
     aspect: '16:9',
     featured: true,
-    desc: 'A cinematic brand documentary showcasing Touchstone Communications — culture, people, and purpose.',
+    desc: 'Aiman\'s journey at Touchstone Communications — the people, the culture and the growth behind the work.',
     ...assets('touchstone-brand-film'),
   },
   // TODO: confirm titles and year with Ali
@@ -420,24 +421,44 @@ export const videos = [
   },
 ]
 
-// The five chapters of the Work page, in page order. Each is tied to one service (`serviceId`)
+// The six chapters of the Work page, in page order. Each is tied to one service (`serviceId`)
 // and shows at most three films: `filmSlugs` sets the order and the first one is the lead.
 // `previewVideoId` plays on the home page chapter rows; `navLabel` is the short sticky-bar label.
 // TODO: from Ali — confirm chapter descriptions and film picks (a third wedding film from Phase 0).
 export const chapters = [
   {
-    id: 'brand',
+    id: 'weddings',
     number: '01',
+    title: 'Weddings',
+    navLabel: 'Weddings',
+    desc: 'Bridal films and couple shoots, cut for the feeling of the day.',
+    serviceId: 'wedding',
+    filmSlugs: ['bushra-hussain-wedding', 'kudsiya-bridal'],
+    previewVideoId: 'bushra-hussain-wedding',
+  },
+  {
+    id: 'success-stories',
+    number: '02',
+    title: 'Success Stories',
+    navLabel: 'Success Stories',
+    desc: 'Real people and the journeys that shaped them, told in their own words.',
+    serviceId: 'documentary',
+    filmSlugs: ['aiman-success-story', 'talha-success-story'],
+    previewVideoId: 'aiman-success-story',
+  },
+  {
+    id: 'brand',
+    number: '03',
     title: 'Brand & Corporate',
     navLabel: 'Brand',
     desc: 'Brand films and corporate stories for companies that want to be remembered.',
     serviceId: 'corporate',
-    filmSlugs: ['touchstone-brand-film', 'premier-league-highlights', 'property-walkthrough'],
-    previewVideoId: 'touchstone-brand-film',
+    filmSlugs: ['premier-league-highlights', 'property-walkthrough'],
+    previewVideoId: 'premier-league-highlights',
   },
   {
     id: 'fashion',
-    number: '02',
+    number: '04',
     title: 'Fashion & Beauty',
     navLabel: 'Fashion',
     desc: 'Campaign films and product shoots for labels, cut for texture, light and movement.',
@@ -447,33 +468,23 @@ export const chapters = [
   },
   {
     id: 'documentary',
-    number: '03',
+    number: '05',
     title: 'Documentary & Stories',
     navLabel: 'Documentary',
     desc: 'Longer stories about people, health and the work they do.',
     serviceId: 'documentary',
-    filmSlugs: ['dr-shandana-healthcare', 'breast-cancer-awareness', 'talha-success-story'],
+    filmSlugs: ['dr-shandana-healthcare', 'breast-cancer-awareness'],
     previewVideoId: 'breast-cancer-awareness',
   },
   {
     id: 'short-form',
-    number: '04',
+    number: '06',
     title: 'Short Form & Reels',
     navLabel: 'Short Form',
     desc: 'Vertical reels and social cuts built for the feed.',
     serviceId: 'short-form',
     filmSlugs: ['clothing-brand-reel', 'khais-brand-reel', 'clothing-behind-the-shoot'],
     previewVideoId: 'clothing-brand-reel',
-  },
-  {
-    id: 'weddings',
-    number: '05',
-    title: 'Weddings',
-    navLabel: 'Weddings',
-    desc: 'Bridal films and couple shoots, cut for the feeling of the day.',
-    serviceId: 'wedding',
-    filmSlugs: ['kudsiya-bridal', 'bushra-hussain-wedding'],
-    previewVideoId: 'kudsiya-bridal',
   },
 ]
 
@@ -502,8 +513,8 @@ if (import.meta.env.DEV) {
 }
 
 export const showreel = {
-  // Plays the Premier League film until Ali sends a dedicated 60–90s reel.
-  videoSlug: 'premier-league-highlights',
+  // The Bushra & Hussain wedding film: the home hero loop and the top of /work.
+  videoSlug: 'bushra-hussain-wedding',
   // Short silent loop behind the home hero (scripts/encode-videos.sh --loop).
   // TODO: from Ali — once the loop cut is encoded and uploaded, set
   //   loop: 'v2/showreel/showreel-loop.mp4', loopPoster: 'v2/showreel/showreel-loop-poster'
@@ -513,7 +524,7 @@ export const showreel = {
   hud: { left: 'Rawalpindi · Remote Worldwide', right: site.availability },
   // Home hero headline, one entry per line. TODO: from Ali — confirm copy.
   eyebrow: 'Videographer & Editor',
-  headline: [{ text: 'Raw footage,' }, { text: 'cut into films' }, { text: 'people feel.', accent: true }],
+  headline: [{ text: 'I film the silence' }, { text: 'between emotions.', accent: true }],
   intro: 'Weddings, brands and documentaries, edited and graded in Rawalpindi for clients worldwide.',
   title: 'A year, in motion.',
   meta: 'Selected Works · 2025–2026',
