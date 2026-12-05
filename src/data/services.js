@@ -25,7 +25,7 @@ export const services = [
     deliverables: ['Brand films', 'Motion graphics', 'Multiple revisions', 'Branded delivery'],
     turnaround: '5–7 days',
     priceFrom: null,
-    chapter: 'brand',
+    chapter: 'corporate-events',
   },
   {
     id: 'short-form',
@@ -45,7 +45,7 @@ export const services = [
     deliverables: ['Story structure', 'Interview cutting', 'Sound design', 'Colour grade'],
     turnaround: '2–4 weeks',
     priceFrom: null,
-    chapter: 'documentary',
+    chapter: 'corporate-talks',
   },
   {
     id: 'color-grading',
