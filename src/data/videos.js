@@ -63,6 +63,20 @@ export const videos = [
     desc: 'Aiman\'s journey at Touchstone Communications — the people, the culture and the growth behind the work.',
     ...assets('touchstone-brand-film'),
   },
+  // TODO: confirm title and year with Ali
+  {
+    slug: 'iram-ahmed-success-story',
+    title: 'Iram Ahmed Success Story',
+    client: 'Touchstone Communications',
+    category: 'success-stories',
+    year: 2025,
+    type: 'Success Story',
+    duration: 176,
+    aspect: '16:9',
+    featured: false,
+    desc: 'In just a decade, Iram Ahmed rose from Team Lead to Associate Director of Operations at Touchstone Communications — in her own words.',
+    ...assets('iram-ahmed-success-story', { hd: false }),
+  },
   // TODO: confirm titles and year with Ali
   {
     slug: 'premier-league-part-2',
@@ -489,7 +503,7 @@ export const chapters = [
     navLabel: 'Success Stories',
     desc: 'Real people and the journeys that shaped them, told in their own words.',
     serviceId: 'documentary',
-    filmSlugs: ['aiman-success-story', 'talha-success-story', 'touchstone-office-tour'],
+    filmSlugs: ['aiman-success-story', 'talha-success-story', 'iram-ahmed-success-story', 'touchstone-office-tour'],
     previewVideoId: 'aiman-success-story',
   },
   {
